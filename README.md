@@ -44,7 +44,9 @@
 
 ## 数据说明
 
-数据来自差饷物业估价署（Rating and Valuation Department）「物业市场统计资料」，经 [DATA.GOV.HK](https://data.gov.hk) 开放下载：
+数据来自差饷物业估价署（Rating and Valuation Department）「物业市场统计资料」，经 [DATA.GOV.HK](https://data.gov.hk) 开放下载（[数据集页面](https://data.gov.hk/en-data/dataset/hk-rvd-tsinfo_rvd-property-market-statistics)）：
+
+> 完整分析流程见 [analysis.ipynb](analysis.ipynb)。
 
 - `prices_monthly.csv`：私人住宅**每月平均售价**（港元/㎡），按面积等级 × 区域，自 1999 年。
 - `rentals_monthly.csv`：私人住宅**每月平均租金**（港元/㎡），同上。
